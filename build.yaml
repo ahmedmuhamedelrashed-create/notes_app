@@ -1,0 +1,11 @@
+# Drift code generation options.
+#
+# store_date_time_values_as_text keeps DateTime columns as ISO-8601 text
+# instead of integer Unix seconds. The sync layer compares timestamps across
+# devices with last-write-wins, so sub-second precision matters.
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          store_date_time_values_as_text: true

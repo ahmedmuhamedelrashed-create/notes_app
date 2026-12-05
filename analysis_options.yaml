@@ -1,0 +1,28 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
+  exclude:
+    - "**/*.g.dart"
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+  errors:
+    # Flutter 3.47+ deprecates `package:flutter/material.dart` in favour of the
+    # `material_ui` package. This project keeps the classic import so it also
+    # builds on the current stable releases; the widgets are identical.
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_print: true
+    prefer_single_quotes: true
+    sort_child_properties_last: true
+    use_super_parameters: true
+    # Named constructor parameters cannot use `this._private`, and the private
+    # field plus public parameter pattern is intentional here.
+    prefer_initializing_formals: false
